@@ -1,5 +1,5 @@
 context:
-  version: "0.82.0"
+  version: "0.85.1"
 
 package:
   name: worktrunk
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/max-sixty/worktrunk/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: c4ecdcbd05236bc5455c203813c73ab4598e231e6deecbd00961d3c9b04a1dc5
+  sha256: d3a855a669218e4d838df7ebf9435067248b26a980a7d713e5a1112a4d20a813
 
 build:
   number: 0
@@ -52,7 +52,8 @@ about:
     template support.
   license: MIT OR Apache-2.0
   license_file:
-    - LICENSE
+    - LICENSE-APACHE
+    - LICENSE-MIT
     - THIRDPARTY.yml
   documentation: https://docs.rs/worktrunk
   repository: https://github.com/max-sixty/worktrunk
