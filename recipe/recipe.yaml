@@ -52,7 +52,8 @@ about:
     template support.
   license: MIT OR Apache-2.0
   license_file:
-    - LICENSE
+    - LICENSE-APACHE
+    - LICENSE-MIT
     - THIRDPARTY.yml
   documentation: https://docs.rs/worktrunk
   repository: https://github.com/max-sixty/worktrunk
